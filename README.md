@@ -36,6 +36,7 @@
 - **RAW 位深与机内 12-bit（含死路/可用 PC 原型）** → [`docs/25-RAW位深与机内12bit-实验结论与死路-2026-12-20.md`](docs/25-RAW位深与机内12bit-实验结论与死路-2026-12-20.md)；样本与验证脚本在独立仓库 [`t2r05/fx30-raw-bitdepth-samples`](https://github.com/t2r05/fx30-raw-bitdepth-samples)
 - **闪光灯解锁（实验性，已回滚；含可用部分与已知问题）** → [`docs/24-FX30闪光解锁-可用部分与已知问题-2026-12-18.md`](docs/24-FX30闪光解锁-可用部分与已知问题-2026-12-18.md)
 - 想了解边界 → [`docs/17-disclaimer-and-boundaries.md`](docs/17-disclaimer-and-boundaries.md)
+- **想让照片模式原生风扇四档（Auto/Minimum/Off in Rec/Always off）生效（6.01，真机四档已验证）** → 独立仓库 [`t2r05/fx30-fan-control`](https://github.com/t2r05/fx30-fan-control)（基于 Pilot SD 模块的 `pilot_fan_policy`，含源码、复现编译与四档实测结论；不放进本仓库以保持「不含载荷下发脚本」边界）
 - **借鉴了谁、回馈了什么** → [`CREDITS.md`](CREDITS.md)
 - 想看过程记录（为什么当时那样判断）→ [`research-log/`](research-log/README.md)（历史日志，非现行结论）
 
